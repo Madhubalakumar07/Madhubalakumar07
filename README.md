@@ -81,10 +81,10 @@
 </p>
 
 ### 🚀 Deployments
-
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" height="50"/>
-  <img src="https://cdn.simpleicons.org/render/46E3B7" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" height="50" alt="Streamlit"/>
+  <img src="https://cdn.simpleicons.org/render/46E3B7" height="50" alt="Render"/>
+  <img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="50" alt="Hugging Face"/>
 </p>
 
 ---
