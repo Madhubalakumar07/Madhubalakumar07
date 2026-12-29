@@ -29,11 +29,11 @@
 
 - 🎓 Studying **Artificial Intelligence and Machine Learning**
 - 💻 Strong in **Python, Java, C & Data Structures**
-- 🧩 Solved **200+ problems on LeetCode**
+- 🧩 Solved **300+ problems on LeetCode**
 - ⭐ HackerRank **Python ⭐⭐⭐⭐ | Java ⭐⭐⭐**
-- 🟢 Active on **Codeforces**
+- 🟢 Active on **LeetCode and Codeforces**
 - 🤖 Interested in **Machine Learning, Deep Learning & Computer Vision**
-- 🌐 Exploring **Full Stack Development**
+- 🌐 Exploring **AI Agents and Gen AI**
 - 🚀 Building real-world projects and continuously improving my skills
 - ⚡ **Fun fact:** I trust logic more than guesses 😄
 
